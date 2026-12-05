@@ -8,7 +8,7 @@ SELECT
   AVG(failure_probability)         AS avg_failure_probability,
   COUNTIF(alert_triggered)         AS alerts_triggered,
   COUNT(*)                         AS total_readings
-FROM `vitalcar-tcc.vitalcar_analytics.sensor_readings`
+FROM `seberino-academic.vitalcar_analytics.sensor_readings`
 WHERE timestamp >= TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 30 DAY)
 GROUP BY 1, 2
 ORDER BY 1 ASC

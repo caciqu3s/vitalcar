@@ -7,6 +7,6 @@ SELECT
   severity,
   COUNT(*)                                                        AS occurrences,
   ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (), 2)             AS percentage
-FROM `vitalcar-tcc.vitalcar_analytics.dtc_events`
+FROM `seberino-academic.vitalcar_analytics.dtc_events`
 GROUP BY 1, 2, 3
 ORDER BY 4 DESC

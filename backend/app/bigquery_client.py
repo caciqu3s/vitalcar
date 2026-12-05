@@ -4,7 +4,7 @@ import asyncio
 import os
 
 _client = None
-DATASET = "vitalcar-tcc.vitalcar_analytics"
+DATASET = f"{os.environ.get('GCP_PROJECT_ID', 'vitalcar-tcc')}.vitalcar_analytics"
 
 
 def _get_client():

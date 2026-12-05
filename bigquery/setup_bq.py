@@ -10,7 +10,7 @@ Usage:
 
 from google.cloud import bigquery
 
-PROJECT  = "vitalcar-tcc"
+PROJECT  = "seberino-academic"
 DATASET  = "vitalcar_analytics"
 LOCATION = "US"
 
