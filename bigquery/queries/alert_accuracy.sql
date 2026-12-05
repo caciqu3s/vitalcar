@@ -12,6 +12,6 @@ SELECT
   ROUND(AVG(probability) * 100, 2) AS avg_probability_pct,
   COUNTIF(prediction = 1)          AS model_predicted_failure,
   COUNT(*)                         AS total
-FROM `vitalcar-tcc.vitalcar_analytics.model_predictions`
+FROM `seberino-academic.vitalcar_analytics.model_predictions`
 GROUP BY 1
 ORDER BY 2 DESC
